@@ -92,10 +92,10 @@ const renderFallback = () => (
 );
 
 export const routesSection: RouteObject[] = [
-  // {
-  //   index: true,
-  //   element: <Navigate to="/user/dashboard" replace />
-  // },
+  {
+    index: true,
+    element: <Navigate to="/sign-in" replace />
+  },
   {
     element: (
       <ProtectedRoute>
